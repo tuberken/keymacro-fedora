@@ -1,0 +1,2 @@
+KERNEL=="uinput", MODE="0660", GROUP="input", TAG+="uaccess"
+SUBSYSTEM=="input", KERNEL=="event*", TAG+="uaccess"

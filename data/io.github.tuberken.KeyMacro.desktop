@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=KeyMacro
+Comment=Keyboard and mouse macro tool with randomized delays
+Exec=keymacro
+Icon=io.github.tuberken.KeyMacro
+Terminal=false
+Categories=Utility;GTK;
+StartupNotify=true
+StartupWMClass=io.github.tuberken.KeyMacro
